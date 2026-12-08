@@ -92,6 +92,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.CreateWAssistantConversationsMessagesEditRequestMention>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAssistantConversationsMessagesEditRequestMention))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAssistantConversationsMessagesValidateActionRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved), TypeInfoPropertyName = "CreateWAssistantConversationsMessagesValidateActionRequestApproved2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantConversationsSharingRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ConversationSharingChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAssistantConversationsRequest))]
@@ -125,6 +126,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ConversationSharingChangeVariant3Permission?), TypeInfoPropertyName = "NullableConversationSharingChangeVariant3Permission2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ModelSelectionReasoningEffort?), TypeInfoPropertyName = "NullableModelSelectionReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.OneOf<global::Dust.PatchWAssistantConversationsRequestVariant1, global::Dust.PatchWAssistantConversationsRequestVariant2>?), TypeInfoPropertyName = "NullableOneOfPatchWAssistantConversationsRequestVariant1PatchWAssistantConversationsRequestVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved?), TypeInfoPropertyName = "NullableCreateWAssistantConversationsMessagesValidateActionRequestApproved2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ConversationConsumptionToolDetails>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ConversationConsumptionModelDetails>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ConversationConsumptionAgentDetails>))]
@@ -247,7 +249,11 @@ namespace Dust
 
                     || typeToConvert == typeof(global::Dust.ModelSelectionReasoningEffort)
 
-                    || typeToConvert == typeof(global::Dust.ModelSelectionReasoningEffort?);
+                    || typeToConvert == typeof(global::Dust.ModelSelectionReasoningEffort?)
+
+                    || typeToConvert == typeof(global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved)
+
+                    || typeToConvert == typeof(global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -332,6 +338,16 @@ namespace Dust
                 if (typeToConvert == typeof(global::Dust.ModelSelectionReasoningEffort?))
                 {
                     return new global::Dust.JsonConverters.ModelSelectionReasoningEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved))
+                {
+                    return new global::Dust.JsonConverters.CreateWAssistantConversationsMessagesValidateActionRequestApprovedJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved?))
+                {
+                    return new global::Dust.JsonConverters.CreateWAssistantConversationsMessagesValidateActionRequestApprovedNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
