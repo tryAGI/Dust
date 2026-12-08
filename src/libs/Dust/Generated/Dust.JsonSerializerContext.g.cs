@@ -107,6 +107,10 @@ namespace Dust
 
             typeof(global::Dust.JsonConverters.CreateWAnalyticsConsumptionExportRequestFormatNullableJsonConverter),
 
+            typeof(global::Dust.JsonConverters.CreateWAnalyticsConsumptionExportRequestCsvDelimiterJsonConverter),
+
+            typeof(global::Dust.JsonConverters.CreateWAnalyticsConsumptionExportRequestCsvDelimiterNullableJsonConverter),
+
             typeof(global::Dust.JsonConverters.PatchWAssistantAgentConfigurationsRequestAgentScopeJsonConverter),
 
             typeof(global::Dust.JsonConverters.PatchWAssistantAgentConfigurationsRequestAgentScopeNullableJsonConverter),
@@ -336,6 +340,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFormat), TypeInfoPropertyName = "CreateWAnalyticsConsumptionExportRequestFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter), TypeInfoPropertyName = "CreateWAnalyticsConsumptionExportRequestCsvDelimiter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgent))]
