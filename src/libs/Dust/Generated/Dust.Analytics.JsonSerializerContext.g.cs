@@ -21,11 +21,13 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFormat), TypeInfoPropertyName = "CreateWAnalyticsConsumptionExportRequestFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter), TypeInfoPropertyName = "CreateWAnalyticsConsumptionExportRequestCsvDelimiter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.GetWAnalyticsExportTable), TypeInfoPropertyName = "GetWAnalyticsExportTable2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.GetWAnalyticsExportFormat), TypeInfoPropertyName = "GetWAnalyticsExportFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFormat?), TypeInfoPropertyName = "NullableCreateWAnalyticsConsumptionExportRequestFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter?), TypeInfoPropertyName = "NullableCreateWAnalyticsConsumptionExportRequestCsvDelimiter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.GetWAnalyticsExportTable?), TypeInfoPropertyName = "NullableGetWAnalyticsExportTable2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.GetWAnalyticsExportFormat?), TypeInfoPropertyName = "NullableGetWAnalyticsExportFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
@@ -103,6 +105,10 @@ namespace Dust
 
                     || typeToConvert == typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFormat?)
 
+                    || typeToConvert == typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter)
+
+                    || typeToConvert == typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter?)
+
                     || typeToConvert == typeof(global::Dust.GetWAnalyticsExportTable)
 
                     || typeToConvert == typeof(global::Dust.GetWAnalyticsExportTable?)
@@ -124,6 +130,16 @@ namespace Dust
                 if (typeToConvert == typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFormat?))
                 {
                     return new global::Dust.JsonConverters.CreateWAnalyticsConsumptionExportRequestFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter))
+                {
+                    return new global::Dust.JsonConverters.CreateWAnalyticsConsumptionExportRequestCsvDelimiterJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter?))
+                {
+                    return new global::Dust.JsonConverters.CreateWAnalyticsConsumptionExportRequestCsvDelimiterNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Dust.GetWAnalyticsExportTable))

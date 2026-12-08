@@ -184,6 +184,14 @@
                     ],
                     "description": "Output format (defaults to csv)"
                   },
+                  "csvDelimiter": {
+                    "type": "string",
+                    "enum": [
+                      "comma",
+                      "semicolon"
+                    ],
+                    "description": "Delimiter of the csv format (defaults to comma). `semicolon` is meant for Excel in\nlocales where the comma is the decimal separator: the file is delimited with `;`\nand starts with a UTF-8 byte order mark. Cells and columns are otherwise the same,\nand cells holding a `;`, such as the lists of `userGroupIds`, are quoted. Not\naccepted with the ndjson format.\n"
+                  },
                   "filter": {
                     "type": "object",
                     "description": "Optional dimension filters. Each key maps to an array of string identifiers to include.\nEach value must be at most 256 characters. The total number of values across all dimensions must not exceed 500.\n",
@@ -285,7 +293,7 @@
             }
           },
           "400": {
-            "description": "Invalid request body (missing fields, invalid dates, range exceeds 30 days)"
+            "description": "Invalid request body (missing fields, invalid dates, range exceeds 30 days, csvDelimiter with the ndjson format)"
           },
           "403": {
             "description": "The API key has no admin scope and the export is not restricted to groups whose\nanalytics it can read.\n"

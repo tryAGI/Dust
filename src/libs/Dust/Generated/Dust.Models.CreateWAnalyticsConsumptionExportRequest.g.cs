@@ -34,6 +34,17 @@ namespace Dust
         public global::Dust.CreateWAnalyticsConsumptionExportRequestFormat? Format { get; set; }
 
         /// <summary>
+        /// Delimiter of the csv format (defaults to comma). `semicolon` is meant for Excel in<br/>
+        /// locales where the comma is the decimal separator: the file is delimited with `;`<br/>
+        /// and starts with a UTF-8 byte order mark. Cells and columns are otherwise the same,<br/>
+        /// and cells holding a `;`, such as the lists of `userGroupIds`, are quoted. Not<br/>
+        /// accepted with the ndjson format.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("csvDelimiter")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Dust.JsonConverters.CreateWAnalyticsConsumptionExportRequestCsvDelimiterJsonConverter))]
+        public global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter? CsvDelimiter { get; set; }
+
+        /// <summary>
         /// Optional dimension filters. Each key maps to an array of string identifiers to include.<br/>
         /// Each value must be at most 256 characters. The total number of values across all dimensions must not exceed 500.
         /// </summary>
@@ -60,6 +71,13 @@ namespace Dust
         /// <param name="format">
         /// Output format (defaults to csv)
         /// </param>
+        /// <param name="csvDelimiter">
+        /// Delimiter of the csv format (defaults to comma). `semicolon` is meant for Excel in<br/>
+        /// locales where the comma is the decimal separator: the file is delimited with `;`<br/>
+        /// and starts with a UTF-8 byte order mark. Cells and columns are otherwise the same,<br/>
+        /// and cells holding a `;`, such as the lists of `userGroupIds`, are quoted. Not<br/>
+        /// accepted with the ndjson format.
+        /// </param>
         /// <param name="filter">
         /// Optional dimension filters. Each key maps to an array of string identifiers to include.<br/>
         /// Each value must be at most 256 characters. The total number of values across all dimensions must not exceed 500.
@@ -71,11 +89,13 @@ namespace Dust
             global::System.DateTime startDate,
             global::System.DateTime endDate,
             global::Dust.CreateWAnalyticsConsumptionExportRequestFormat? format,
+            global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter? csvDelimiter,
             global::Dust.CreateWAnalyticsConsumptionExportRequestFilter? filter)
         {
             this.StartDate = startDate;
             this.EndDate = endDate;
             this.Format = format;
+            this.CsvDelimiter = csvDelimiter;
             this.Filter = filter;
         }
 
