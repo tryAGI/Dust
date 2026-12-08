@@ -614,7 +614,7 @@ namespace Dust
         /// ID of the action to validate
         /// </param>
         /// <param name="approved">
-        /// Whether the action is approved or rejected
+        /// Decision on the action. `always_approved` approves it and, when the tool allows it, stops asking for later calls of the same tool: any call for low-stake tools, only calls with the same approval-scoped argument values for medium-stake tools. For other tools it behaves like `approved`.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -624,7 +624,7 @@ namespace Dust
             string cId,
             string mId,
             string actionId,
-            bool approved,
+            global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved approved,
             global::Dust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {

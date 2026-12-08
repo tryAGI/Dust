@@ -2489,8 +2489,13 @@
                     "description": "ID of the action to validate"
                   },
                   "approved": {
-                    "type": "boolean",
-                    "description": "Whether the action is approved or rejected"
+                    "type": "string",
+                    "enum": [
+                      "approved",
+                      "rejected",
+                      "always_approved"
+                    ],
+                    "description": "Decision on the action. `always_approved` approves it and, when the tool allows it, stops asking for later calls of the same tool: any call for low-stake tools, only calls with the same approval-scoped argument values for medium-stake tools. For other tools it behaves like `approved`.\n"
                   }
                 }
               }
@@ -4360,7 +4365,7 @@
                       "type": "string",
                       "format": "email"
                     },
-                    "description": "Optional editor email addresses to add to imported or updated skills. Editors must be active workspace members. Existing skills keep their current editors."
+                    "description": "Editor email addresses to add to imported or updated skills. Editors must be active workspace members. Existing skills keep their current editors. Required when the import creates a skill and the request is authenticated with an API key, so that every new skill has at least one editor."
                   },
                   "availability": {
                     "type": "string",

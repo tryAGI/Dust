@@ -16,11 +16,12 @@ namespace Dust
         public required string ActionId { get; set; }
 
         /// <summary>
-        /// Whether the action is approved or rejected
+        /// Decision on the action. `always_approved` approves it and, when the tool allows it, stops asking for later calls of the same tool: any call for low-stake tools, only calls with the same approval-scoped argument values for medium-stake tools. For other tools it behaves like `approved`.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("approved")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Dust.JsonConverters.CreateWAssistantConversationsMessagesValidateActionRequestApprovedJsonConverter))]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required bool Approved { get; set; }
+        public required global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved Approved { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -35,14 +36,14 @@ namespace Dust
         /// ID of the action to validate
         /// </param>
         /// <param name="approved">
-        /// Whether the action is approved or rejected
+        /// Decision on the action. `always_approved` approves it and, when the tool allows it, stops asking for later calls of the same tool: any call for low-stake tools, only calls with the same approval-scoped argument values for medium-stake tools. For other tools it behaves like `approved`.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateWAssistantConversationsMessagesValidateActionRequest(
             string actionId,
-            bool approved)
+            global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved approved)
         {
             this.ActionId = actionId ?? throw new global::System.ArgumentNullException(nameof(actionId));
             this.Approved = approved;
