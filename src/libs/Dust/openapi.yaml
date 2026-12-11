@@ -133,7 +133,7 @@
     "/api/v1/w/{wId}/analytics/consumption/export": {
       "post": {
         "summary": "Export consumption analytics",
-        "description": "Export per-call consumption analytics for the workspace identified by {wId}.\nEach row represents one unit of billed credit consumption (an LLM call, a tool call, a Frame App charge or an inference hook charge).\nFrame App charge rows leave the agent and message columns empty, and fill the user columns with the user the charge is billed to, empty for workspace pool charges.\nInference hook charge rows fill the agent, message and conversation columns from the hook checkpoint the charge names, leave\nthem empty when that message no longer exists, and leave the user and space columns empty.\nThe export can be filtered by various dimensions (agents, users, API keys, groups, models, tools, skills, sources, tags).\nThe export is limited to a maximum of 30 days per request and times out after 10 seconds: reduce the time range\nor apply filters to reduce the number of rows if you encounter a timeout.\nResults are streamed, if an error occurs, an error message is appended and the stream is closed.\n\nAn admin API key can export the whole workspace. Any other API key must filter on `groups`, and\nmust be allowed to read the analytics of every group listed. The rows then cover the messages of\nthe users who were members of those groups when the message was sent, and the `userGroupIds`\nand `userGroupNames` columns only list the requested groups. Frame App and inference hook charges are not\nindexed with a message, so a `groups` filtered export never includes them.\n",
+        "description": "Export per-call consumption analytics for the workspace identified by {wId}.\nEach row represents one unit of billed credit consumption (an LLM call, a tool call, a Frame App charge or an inference hook charge).\nFrame App charge rows leave the agent and message columns empty, and fill the user columns with the user the charge is billed to, empty for workspace pool charges.\nInference hook charge rows fill the agent, message and conversation columns from the hook checkpoint the charge names, leave\nthem empty when that message no longer exists, and leave the user and space columns empty.\nThe `budgetGroupId` and `budgetGroupName` columns name the group budget the row's credits counted against,\nas recorded when they were charged. They are empty when the credits did not count against a group budget,\nand for an API key that is not an admin key and may not read that group's usage.\nThe export can be filtered by various dimensions (agents, users, API keys, groups, models, tools, skills, sources, tags).\nThe export is limited to a maximum of 30 days per request and times out after 10 seconds: reduce the time range\nor apply filters to reduce the number of rows if you encounter a timeout.\nResults are streamed, if an error occurs, an error message is appended and the stream is closed.\n\nAn admin API key can export the whole workspace. Any other API key must filter on `groups`, and\nmust be allowed to read the analytics of every group listed. The rows then cover the messages of\nthe users who were members of those groups when the message was sent, and the `userGroupIds`\nand `userGroupNames` columns only list the requested groups. Frame App and inference hook charges are not\nindexed with a message, so a `groups` filtered export never includes them.\n",
         "tags": [
           "Analytics"
         ],
@@ -1287,7 +1287,7 @@
     "/api/v1/w/{wId}/assistant/conversations/{cId}/consumption": {
       "get": {
         "summary": "Get conversation consumption",
-        "description": "Get the same credit breakdown as the conversation consumption view for a conversation\nthe caller can read. Returns stable billed credits for terminal agent messages, including\nsuperseded message versions and accessible recursively spawned run-agent conversations.\nIn-progress messages are excluded until they reach a terminal state.\n\nDetails use each billed message's newest complete stored attribution. They are null when\nno messages have positive billed credits or any billed message lacks complete attribution.\nAgent work and tool attributions partition the bill. Models and agents are alternative\ngroupings of that bill, not additional charges. This endpoint does not return token counts\nor a cached-versus-uncached input breakdown.\n",
+        "description": "Get the same credit breakdown as the conversation consumption view for a conversation\nthe caller can read. Returns the credits billed so far for every agent message, including\nsuperseded message versions, messages still running and accessible recursively spawned\nrun-agent conversations.\n\nDetails break down the bill of each billed message. They are null when no messages have\npositive billed credits, or when the bill of one message cannot be broken down, such as a\nmessage billed before breakdowns were available. Agent work and tool attributions\npartition the bill. Models and agents are alternative groupings of that bill, not additional charges. This endpoint does not return token counts\nor a cached-versus-uncached input breakdown.\n",
         "tags": [
           "Conversations"
         ],
@@ -7056,7 +7056,7 @@
         "properties": {
           "billedCredits": {
             "type": "number",
-            "description": "Stable billed Dust credits for terminal agent messages in the conversation and its accessible run-agent descendants, including superseded message versions."
+            "description": "Dust credits billed so far for the agent messages of the conversation and its accessible run-agent descendants, including superseded message versions and messages still running."
           },
           "details": {
             "type": "object",
@@ -7066,13 +7066,13 @@
                 "$ref": "#/components/schemas/ConversationConsumptionDetails"
               }
             ],
-            "description": "Null when no messages have positive billed credits or any billed message lacks complete attribution."
+            "description": "Null when no messages have positive billed credits, or when the bill of one message cannot be broken down, such as a message billed before breakdowns were available."
           }
         }
       },
       "ConversationConsumptionDetails": {
         "type": "object",
-        "description": "Attribution reconciled to the bill through model input rows. Agent work plus tool attributed credits partition the bill; models and agents are alternative groupings, not additional charges.",
+        "description": "Attribution reconciled to the bill through model input rows. Agent work and tool attributed credits partition the bill; models and agents are alternative groupings, not additional charges.",
         "required": [
           "agentWorkCredits",
           "tools",
@@ -9010,7 +9010,8 @@
           },
           "customPrompt": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "description": "Null when the trigger has no prompt or when the caller cannot see it. Admin API keys always see it. An admin signed in with OAuth sees it on the triggers they edit or receive runs from, or on every trigger when the workspace lets admins see private agents and skills."
           },
           "naturalLanguageDescription": {
             "type": "string",

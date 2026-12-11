@@ -59,13 +59,13 @@ namespace Dust
         /// <summary>
         /// Get conversation consumption<br/>
         /// Get the same credit breakdown as the conversation consumption view for a conversation<br/>
-        /// the caller can read. Returns stable billed credits for terminal agent messages, including<br/>
-        /// superseded message versions and accessible recursively spawned run-agent conversations.<br/>
-        /// In-progress messages are excluded until they reach a terminal state.<br/>
-        /// Details use each billed message's newest complete stored attribution. They are null when<br/>
-        /// no messages have positive billed credits or any billed message lacks complete attribution.<br/>
-        /// Agent work and tool attributions partition the bill. Models and agents are alternative<br/>
-        /// groupings of that bill, not additional charges. This endpoint does not return token counts<br/>
+        /// the caller can read. Returns the credits billed so far for every agent message, including<br/>
+        /// superseded message versions, messages still running and accessible recursively spawned<br/>
+        /// run-agent conversations.<br/>
+        /// Details break down the bill of each billed message. They are null when no messages have<br/>
+        /// positive billed credits, or when the bill of one message cannot be broken down, such as a<br/>
+        /// message billed before breakdowns were available. Agent work and tool attributions<br/>
+        /// partition the bill. Models and agents are alternative groupings of that bill, not additional charges. This endpoint does not return token counts<br/>
         /// or a cached-versus-uncached input breakdown.
         /// </summary>
         /// <param name="wId"></param>
@@ -91,13 +91,13 @@ namespace Dust
         /// <summary>
         /// Get conversation consumption<br/>
         /// Get the same credit breakdown as the conversation consumption view for a conversation<br/>
-        /// the caller can read. Returns stable billed credits for terminal agent messages, including<br/>
-        /// superseded message versions and accessible recursively spawned run-agent conversations.<br/>
-        /// In-progress messages are excluded until they reach a terminal state.<br/>
-        /// Details use each billed message's newest complete stored attribution. They are null when<br/>
-        /// no messages have positive billed credits or any billed message lacks complete attribution.<br/>
-        /// Agent work and tool attributions partition the bill. Models and agents are alternative<br/>
-        /// groupings of that bill, not additional charges. This endpoint does not return token counts<br/>
+        /// the caller can read. Returns the credits billed so far for every agent message, including<br/>
+        /// superseded message versions, messages still running and accessible recursively spawned<br/>
+        /// run-agent conversations.<br/>
+        /// Details break down the bill of each billed message. They are null when no messages have<br/>
+        /// positive billed credits, or when the bill of one message cannot be broken down, such as a<br/>
+        /// message billed before breakdowns were available. Agent work and tool attributions<br/>
+        /// partition the bill. Models and agents are alternative groupings of that bill, not additional charges. This endpoint does not return token counts<br/>
         /// or a cached-versus-uncached input breakdown.
         /// </summary>
         /// <param name="wId"></param>

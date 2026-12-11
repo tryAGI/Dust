@@ -4,7 +4,7 @@
 namespace Dust
 {
     /// <summary>
-    /// Attribution reconciled to the bill through model input rows. Agent work plus tool attributed credits partition the bill; models and agents are alternative groupings, not additional charges.
+    /// Attribution reconciled to the bill through model input rows. Agent work and tool attributed credits partition the bill; models and agents are alternative groupings, not additional charges.
     /// </summary>
     public sealed partial class ConversationConsumptionDetails
     {
