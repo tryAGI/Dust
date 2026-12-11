@@ -63,6 +63,9 @@ namespace Dust
         /// Frame App charge rows leave the agent and message columns empty, and fill the user columns with the user the charge is billed to, empty for workspace pool charges.<br/>
         /// Inference hook charge rows fill the agent, message and conversation columns from the hook checkpoint the charge names, leave<br/>
         /// them empty when that message no longer exists, and leave the user and space columns empty.<br/>
+        /// The `budgetGroupId` and `budgetGroupName` columns name the group budget the row's credits counted against,<br/>
+        /// as recorded when they were charged. They are empty when the credits did not count against a group budget,<br/>
+        /// and for an API key that is not an admin key and may not read that group's usage.<br/>
         /// The export can be filtered by various dimensions (agents, users, API keys, groups, models, tools, skills, sources, tags).<br/>
         /// The export is limited to a maximum of 30 days per request and times out after 10 seconds: reduce the time range<br/>
         /// or apply filters to reduce the number of rows if you encounter a timeout.<br/>
@@ -102,6 +105,9 @@ namespace Dust
         /// Frame App charge rows leave the agent and message columns empty, and fill the user columns with the user the charge is billed to, empty for workspace pool charges.<br/>
         /// Inference hook charge rows fill the agent, message and conversation columns from the hook checkpoint the charge names, leave<br/>
         /// them empty when that message no longer exists, and leave the user and space columns empty.<br/>
+        /// The `budgetGroupId` and `budgetGroupName` columns name the group budget the row's credits counted against,<br/>
+        /// as recorded when they were charged. They are empty when the credits did not count against a group budget,<br/>
+        /// and for an API key that is not an admin key and may not read that group's usage.<br/>
         /// The export can be filtered by various dimensions (agents, users, API keys, groups, models, tools, skills, sources, tags).<br/>
         /// The export is limited to a maximum of 30 days per request and times out after 10 seconds: reduce the time range<br/>
         /// or apply filters to reduce the number of rows if you encounter a timeout.<br/>
@@ -618,6 +624,9 @@ namespace Dust
         /// Frame App charge rows leave the agent and message columns empty, and fill the user columns with the user the charge is billed to, empty for workspace pool charges.<br/>
         /// Inference hook charge rows fill the agent, message and conversation columns from the hook checkpoint the charge names, leave<br/>
         /// them empty when that message no longer exists, and leave the user and space columns empty.<br/>
+        /// The `budgetGroupId` and `budgetGroupName` columns name the group budget the row's credits counted against,<br/>
+        /// as recorded when they were charged. They are empty when the credits did not count against a group budget,<br/>
+        /// and for an API key that is not an admin key and may not read that group's usage.<br/>
         /// The export can be filtered by various dimensions (agents, users, API keys, groups, models, tools, skills, sources, tags).<br/>
         /// The export is limited to a maximum of 30 days per request and times out after 10 seconds: reduce the time range<br/>
         /// or apply filters to reduce the number of rows if you encounter a timeout.<br/>

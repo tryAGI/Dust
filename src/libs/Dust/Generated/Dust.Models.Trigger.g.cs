@@ -67,7 +67,7 @@ namespace Dust
         public required int CreatedAt { get; set; }
 
         /// <summary>
-        ///
+        /// Null when the trigger has no prompt or when the caller cannot see it. Admin API keys always see it. An admin signed in with OAuth sees it on the triggers they edit or receive runs from, or on every trigger when the workspace lets admins see private agents and skills.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("customPrompt")]
         public string? CustomPrompt { get; set; }
@@ -135,7 +135,9 @@ namespace Dust
         /// config (`intervalDays`, `dayOfWeek`, `hour`, `minute`, `timezone`). For<br/>
         /// `kind: webhook`, `{ includePayload, event?, filter? }`.
         /// </param>
-        /// <param name="customPrompt"></param>
+        /// <param name="customPrompt">
+        /// Null when the trigger has no prompt or when the caller cannot see it. Admin API keys always see it. An admin signed in with OAuth sees it on the triggers they edit or receive runs from, or on every trigger when the workspace lets admins see private agents and skills.
+        /// </param>
         /// <param name="naturalLanguageDescription"></param>
         /// <param name="webhookSource">
         /// Present only for `kind: webhook` triggers
