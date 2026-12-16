@@ -4402,7 +4402,7 @@
             "description": "Unauthorized. Invalid or missing authentication token."
           },
           "403": {
-            "description": "Forbidden. The caller is not a workspace admin, or `reader` without explicit sharing of agents and skills."
+            "description": "Forbidden. The caller is not a workspace admin, cannot share the skill with the whole workspace, or `reader` without explicit sharing of agents and skills."
           },
           "404": {
             "description": "Skill or group not found."
@@ -8942,7 +8942,11 @@
           },
           "canRead": {
             "type": "boolean",
-            "description": "Whether the authenticated actor can read the skill's instructions, tools and files. False when they were redacted for a workspace admin who is not a member of every space the skill requires."
+            "description": "Whether the authenticated actor holds read access to the skill"
+          },
+          "canViewContent": {
+            "type": "boolean",
+            "description": "Whether the skill's instructions, tools and files are returned. False when they were redacted for a workspace admin who cannot read the skill."
           },
           "canWrite": {
             "type": "boolean",
