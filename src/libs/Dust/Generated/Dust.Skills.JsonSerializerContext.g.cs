@@ -20,6 +20,17 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChange), TypeInfoPropertyName = "ResourceAccessChange2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1Role), TypeInfoPropertyName = "ResourceAccessChangeVariant1Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2Role), TypeInfoPropertyName = "ResourceAccessChangeVariant2Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessUser))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessGroup))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessResponseAccess))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.SkillSourceMetadata))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.Skill))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.SkillStatus), TypeInfoPropertyName = "SkillStatus2")]
@@ -40,6 +51,8 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.MCPServerViewServerTool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.MCPServerViewOAuthUseCase), TypeInfoPropertyName = "MCPServerViewOAuthUseCase2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.MCPServerViewEditedByUser))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWSkillsAccessRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWSkillsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<byte[]>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWSkillsRequestOnConflict), TypeInfoPropertyName = "CreateWSkillsRequestOnConflict2")]
@@ -58,6 +71,9 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChange?), TypeInfoPropertyName = "NullableResourceAccessChange2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1Role?), TypeInfoPropertyName = "NullableResourceAccessChangeVariant1Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2Role?), TypeInfoPropertyName = "NullableResourceAccessChangeVariant2Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.SkillStatus?), TypeInfoPropertyName = "NullableSkillStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.SkillSource?), TypeInfoPropertyName = "NullableSkillSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.SkillReinforcement?), TypeInfoPropertyName = "NullableSkillReinforcement2")]
@@ -70,10 +86,13 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.GetWSkillsStatus?), TypeInfoPropertyName = "NullableGetWSkillsStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.GetWSkillsAvailabilityItem?), TypeInfoPropertyName = "NullableGetWSkillsAvailabilityItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.SkillFileAttachment>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.MCPServerView>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.MCPServerViewServerAuthorizationSupportedUseCase>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.MCPServerViewServerTool>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<byte[]>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.GetWSkillsAvailabilityItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.Skill>))]
@@ -126,6 +145,7 @@ namespace Dust
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::Dust.JsonConverters.ResourceAccessChangeJsonConverter());
             options.Converters.Add(new global::Dust.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
             options.Converters.Add(new global::Dust.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
@@ -149,7 +169,15 @@ namespace Dust
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Dust.SkillStatus)
+                    typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role)
+
+                    || typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role?)
+
+                    || typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role)
+
+                    || typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role?)
+
+                    || typeToConvert == typeof(global::Dust.SkillStatus)
 
                     || typeToConvert == typeof(global::Dust.SkillStatus?)
 
@@ -198,6 +226,26 @@ namespace Dust
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant1RoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role?))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant1RoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant2RoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role?))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant2RoleNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Dust.SkillStatus))
                 {
                     return new global::Dust.JsonConverters.SkillStatusJsonConverter();
