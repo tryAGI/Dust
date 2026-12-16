@@ -517,6 +517,140 @@
         }
       }
     },
+    "/api/v1/w/{wId}/assistant/agent_configurations/{sId}/access": {
+      "get": {
+        "summary": "Get who can access an agent",
+        "description": "List the members and groups of the workspace that edit the agent identified by {sId}, and, when explicit agent sharing is enabled on the workspace, those it is shared with as readers. Requires a workspace admin API key, or an access token of a workspace admin.",
+        "tags": [
+          "Agents"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "wId",
+            "required": true,
+            "description": "ID of the workspace",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "sId",
+            "required": true,
+            "description": "ID of the agent configuration",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Who can access the agent",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResourceAccessResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized. Invalid or missing authentication token."
+          },
+          "403": {
+            "description": "Forbidden. The caller is not a workspace admin."
+          },
+          "404": {
+            "description": "Agent configuration not found, or a global agent."
+          }
+        }
+      },
+      "patch": {
+        "summary": "Change who can access an agent",
+        "description": "Give members and groups of the workspace a role on the agent identified by {sId}, or remove their access with `none`. Members and groups not listed keep their role. Requires a workspace admin API key, or an access token of a workspace admin. The `reader` role requires explicit agent sharing to be enabled on the workspace.",
+        "tags": [
+          "Agents"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "wId",
+            "required": true,
+            "description": "ID of the workspace",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "sId",
+            "required": true,
+            "description": "ID of the agent configuration",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "changes"
+                ],
+                "properties": {
+                  "changes": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "items": {
+                      "$ref": "#/components/schemas/ResourceAccessChange"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Who can access the agent after the change",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResourceAccessResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request. Invalid body, a member or group listed twice, an email that is not a member's, a change leaving the agent without any editor, the workspace's group made editor, `reader` without explicit agent sharing, or an agent that is not active."
+          },
+          "401": {
+            "description": "Unauthorized. Invalid or missing authentication token."
+          },
+          "403": {
+            "description": "Forbidden. The caller is not a workspace admin, or cannot share the agent with the whole workspace."
+          },
+          "404": {
+            "description": "Agent configuration or group not found."
+          }
+        }
+      }
+    },
     "/api/v1/w/{wId}/assistant/agent_configurations/{sId}/export/yaml": {
       "get": {
         "summary": "Export agent configuration as YAML",
@@ -4138,6 +4272,140 @@
           },
           "500": {
             "description": "Internal server error"
+          }
+        }
+      }
+    },
+    "/api/v1/w/{wId}/skills/{skillId}/access": {
+      "get": {
+        "summary": "Get who can access a skill",
+        "description": "List the members and groups of the workspace that edit the skill identified by {skillId}, and, when explicit sharing of agents and skills is enabled on the workspace, those it is shared with as readers. Requires a workspace admin API key, or an access token of a workspace admin.",
+        "tags": [
+          "Skills"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "wId",
+            "required": true,
+            "description": "ID of the workspace",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "skillId",
+            "required": true,
+            "description": "ID of the skill",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Who can access the skill",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResourceAccessResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized. Invalid or missing authentication token."
+          },
+          "403": {
+            "description": "Forbidden. The caller is not a workspace admin."
+          },
+          "404": {
+            "description": "Skill not found, or a code-defined skill."
+          }
+        }
+      },
+      "patch": {
+        "summary": "Change who can access a skill",
+        "description": "Give members and groups of the workspace a role on the skill identified by {skillId}, or remove their access with `none`. Members and groups not listed keep their role. Requires a workspace admin API key, or an access token of a workspace admin. The `reader` role requires explicit sharing of agents and skills to be enabled on the workspace.",
+        "tags": [
+          "Skills"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "wId",
+            "required": true,
+            "description": "ID of the workspace",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "skillId",
+            "required": true,
+            "description": "ID of the skill",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "changes"
+                ],
+                "properties": {
+                  "changes": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "items": {
+                      "$ref": "#/components/schemas/ResourceAccessChange"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Who can access the skill after the change",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResourceAccessResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request. Invalid body, a member or group listed twice, an email that is not a member's, a change leaving the skill without any editor, the workspace's group made editor, or a skill that is not active."
+          },
+          "401": {
+            "description": "Unauthorized. Invalid or missing authentication token."
+          },
+          "403": {
+            "description": "Forbidden. The caller is not a workspace admin, or `reader` without explicit sharing of agents and skills."
+          },
+          "404": {
+            "description": "Skill or group not found."
           }
         }
       }
@@ -7967,6 +8235,142 @@
                 "name": {
                   "type": "string",
                   "example": "Support bot"
+                }
+              }
+            }
+          }
+        }
+      },
+      "ResourceAccessChange": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "email",
+              "role"
+            ],
+            "properties": {
+              "email": {
+                "type": "string",
+                "format": "email",
+                "description": "Email of a member of the workspace",
+                "example": "jane@example.com"
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "editor",
+                  "reader",
+                  "none"
+                ],
+                "description": "The role to give, or `none` to remove access. `reader` requires explicit sharing of agents and skills to be enabled on the workspace.\n",
+                "example": "editor"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "groupName",
+              "role"
+            ],
+            "properties": {
+              "groupName": {
+                "type": "string",
+                "description": "Exact name of a group of the workspace, such as \"Workspace\" for all its members (`reader` only)\n",
+                "example": "Engineering"
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "editor",
+                  "reader",
+                  "none"
+                ],
+                "description": "The role to give, or `none` to remove access. `reader` requires explicit sharing of agents and skills to be enabled on the workspace.\n",
+                "example": "reader"
+              }
+            }
+          }
+        ]
+      },
+      "ResourceAccessUser": {
+        "type": "object",
+        "required": [
+          "id",
+          "email"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "ID of the user",
+            "example": "usr_abc123"
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "example": "jane@example.com"
+          }
+        }
+      },
+      "ResourceAccessGroup": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "ID of the group",
+            "example": "grp_abc123"
+          },
+          "name": {
+            "type": "string",
+            "example": "Engineering"
+          }
+        }
+      },
+      "ResourceAccessResponse": {
+        "type": "object",
+        "required": [
+          "access"
+        ],
+        "properties": {
+          "access": {
+            "type": "object",
+            "description": "Who can access an agent or a skill. Each member and group appears once, under its role. `readers` and `readerGroups` are empty unless explicit sharing of agents and skills is enabled on the workspace.\n",
+            "required": [
+              "editors",
+              "editorGroups",
+              "readers",
+              "readerGroups"
+            ],
+            "properties": {
+              "editors": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ResourceAccessUser"
+                }
+              },
+              "editorGroups": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ResourceAccessGroup"
+                }
+              },
+              "readers": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ResourceAccessUser"
+                }
+              },
+              "readerGroups": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ResourceAccessGroup"
                 }
               }
             }

@@ -39,6 +39,14 @@ namespace Dust
 
             typeof(global::Dust.JsonConverters.ConversationSharingChangeVariant3PermissionNullableJsonConverter),
 
+            typeof(global::Dust.JsonConverters.ResourceAccessChangeVariant1RoleJsonConverter),
+
+            typeof(global::Dust.JsonConverters.ResourceAccessChangeVariant1RoleNullableJsonConverter),
+
+            typeof(global::Dust.JsonConverters.ResourceAccessChangeVariant2RoleJsonConverter),
+
+            typeof(global::Dust.JsonConverters.ResourceAccessChangeVariant2RoleNullableJsonConverter),
+
             typeof(global::Dust.JsonConverters.RichMentionTypeJsonConverter),
 
             typeof(global::Dust.JsonConverters.RichMentionTypeNullableJsonConverter),
@@ -217,6 +225,8 @@ namespace Dust
 
             typeof(global::Dust.JsonConverters.ConversationSharingChangeJsonConverter),
 
+            typeof(global::Dust.JsonConverters.ResourceAccessChangeJsonConverter),
+
             typeof(global::Dust.JsonConverters.OneOfJsonConverter<global::Dust.PatchWAssistantConversationsRequestVariant1, global::Dust.PatchWAssistantConversationsRequestVariant2>),
 
             typeof(global::Dust.JsonConverters.OneOfJsonConverter<global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant1, global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant2, global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant3>),
@@ -292,6 +302,17 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ConversationSharingGroup))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ConversationSharingKey>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ConversationSharingKey))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChange), TypeInfoPropertyName = "ResourceAccessChange2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1Role), TypeInfoPropertyName = "ResourceAccessChangeVariant1Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2Role), TypeInfoPropertyName = "ResourceAccessChangeVariant2Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessUser))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessGroup))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessResponseAccess))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.RichMention))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.RichMentionType), TypeInfoPropertyName = "RichMentionType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.Message))]
@@ -346,6 +367,8 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFormat), TypeInfoPropertyName = "CreateWAnalyticsConsumptionExportRequestFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter), TypeInfoPropertyName = "CreateWAnalyticsConsumptionExportRequestCsvDelimiter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWAnalyticsConsumptionExportRequestFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsAccessRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgentScope), TypeInfoPropertyName = "PatchWAssistantAgentConfigurationsRequestAgentScope2")]
@@ -400,6 +423,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWMcpResultsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWSearchRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWSearchToolsUploadRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWSkillsAccessRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWSkillsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<byte[]>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.CreateWSkillsRequestOnConflict), TypeInfoPropertyName = "CreateWSkillsRequestOnConflict2")]
@@ -535,6 +559,8 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ConversationSharingMember>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ConversationSharingGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ConversationSharingKey>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.TableSchemaItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.SkillFileAttachment>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.MCPServerView>))]
@@ -542,6 +568,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.RunTraceItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.MCPServerViewServerAuthorizationSupportedUseCase>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.MCPServerViewServerTool>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.PatchWAssistantAgentConfigurationsRequestTag>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.PatchWAssistantAgentConfigurationsRequestSkill>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItem>))]

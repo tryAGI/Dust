@@ -27,7 +27,20 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.AgentConfigurationTag>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationTag))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationTagKind), TypeInfoPropertyName = "AgentConfigurationTagKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChange), TypeInfoPropertyName = "ResourceAccessChange2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1Role), TypeInfoPropertyName = "ResourceAccessChangeVariant1Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2Role), TypeInfoPropertyName = "ResourceAccessChangeVariant2Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessUser))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessGroup))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessResponseAccess))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsAccessRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.ResourceAccessChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgentScope), TypeInfoPropertyName = "PatchWAssistantAgentConfigurationsRequestAgentScope2")]
@@ -69,6 +82,9 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationTagKind?), TypeInfoPropertyName = "NullableAgentConfigurationTagKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChange?), TypeInfoPropertyName = "NullableResourceAccessChange2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1Role?), TypeInfoPropertyName = "NullableResourceAccessChangeVariant1Role2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant2Role?), TypeInfoPropertyName = "NullableResourceAccessChangeVariant2Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgentScope?), TypeInfoPropertyName = "NullablePatchWAssistantAgentConfigurationsRequestAgentScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestTagKind?), TypeInfoPropertyName = "NullablePatchWAssistantAgentConfigurationsRequestTagKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItemType?), TypeInfoPropertyName = "NullablePatchWAssistantAgentConfigurationsRequestToolsetItemType2")]
@@ -81,6 +97,9 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.AgentSkill>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.AgentConfigurationTag>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessGroup>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.ResourceAccessChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.PatchWAssistantAgentConfigurationsRequestTag>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.PatchWAssistantAgentConfigurationsRequestSkill>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItem>))]
@@ -136,6 +155,7 @@ namespace Dust
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::Dust.JsonConverters.ResourceAccessChangeJsonConverter());
             options.Converters.Add(new global::Dust.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
             options.Converters.Add(new global::Dust.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
@@ -162,6 +182,14 @@ namespace Dust
                     typeToConvert == typeof(global::Dust.AgentConfigurationTagKind)
 
                     || typeToConvert == typeof(global::Dust.AgentConfigurationTagKind?)
+
+                    || typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role)
+
+                    || typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role?)
+
+                    || typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role)
+
+                    || typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role?)
 
                     || typeToConvert == typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgentScope)
 
@@ -212,6 +240,26 @@ namespace Dust
                 if (typeToConvert == typeof(global::Dust.AgentConfigurationTagKind?))
                 {
                     return new global::Dust.JsonConverters.AgentConfigurationTagKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant1RoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant1Role?))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant1RoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant2RoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.ResourceAccessChangeVariant2Role?))
+                {
+                    return new global::Dust.JsonConverters.ResourceAccessChangeVariant2RoleNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Dust.PatchWAssistantAgentConfigurationsRequestAgentScope))
