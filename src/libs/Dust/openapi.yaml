@@ -8903,12 +8903,12 @@
               "on",
               "off"
             ],
-            "description": "Reinforcement setting for the skill"
+            "description": "Self-improvement setting for the skill"
           },
           "lastReinforcementAnalysisAt": {
             "type": "string",
             "nullable": true,
-            "description": "Timestamp of the last reinforcement analysis, when available"
+            "description": "Timestamp of the last self-improvement analysis, when available"
           },
           "requestedSpaceIds": {
             "type": "array",

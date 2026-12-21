@@ -91,14 +91,14 @@ namespace Dust
         public global::Dust.SkillSourceMetadata? SourceMetadata { get; set; }
 
         /// <summary>
-        /// Reinforcement setting for the skill
+        /// Self-improvement setting for the skill
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("reinforcement")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Dust.JsonConverters.SkillReinforcementJsonConverter))]
         public global::Dust.SkillReinforcement? Reinforcement { get; set; }
 
         /// <summary>
-        /// Timestamp of the last reinforcement analysis, when available
+        /// Timestamp of the last self-improvement analysis, when available
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("lastReinforcementAnalysisAt")]
         public string? LastReinforcementAnalysisAt { get; set; }
@@ -218,10 +218,10 @@ namespace Dust
         /// </param>
         /// <param name="sourceMetadata"></param>
         /// <param name="reinforcement">
-        /// Reinforcement setting for the skill
+        /// Self-improvement setting for the skill
         /// </param>
         /// <param name="lastReinforcementAnalysisAt">
-        /// Timestamp of the last reinforcement analysis, when available
+        /// Timestamp of the last self-improvement analysis, when available
         /// </param>
         /// <param name="requestedSpaceIds">
         /// Space identifiers the skill needs access to

@@ -4,7 +4,7 @@
 namespace Dust
 {
     /// <summary>
-    /// Reinforcement setting for the skill
+    /// Self-improvement setting for the skill
     /// </summary>
     public enum SkillReinforcement
     {
