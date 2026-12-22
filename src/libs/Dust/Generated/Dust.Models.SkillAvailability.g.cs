@@ -4,7 +4,7 @@
 namespace Dust
 {
     /// <summary>
-    /// Who the skill is available to (users_and_agents makes it discoverable by agents)
+    /// Who the skill is available to (users_and_agents makes it discoverable by agents). With explicit sharing of agents and skills, editors when the skill is not shared with everyone in the workspace.
     /// </summary>
     public enum SkillAvailability
     {

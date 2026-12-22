@@ -23,6 +23,10 @@ namespace Dust
 
             typeof(global::Dust.JsonConverters.ContextAgenticMessageDataTypeNullableJsonConverter),
 
+            typeof(global::Dust.JsonConverters.AgentConfigurationScopeJsonConverter),
+
+            typeof(global::Dust.JsonConverters.AgentConfigurationScopeNullableJsonConverter),
+
             typeof(global::Dust.JsonConverters.AgentConfigurationTagKindJsonConverter),
 
             typeof(global::Dust.JsonConverters.AgentConfigurationTagKindNullableJsonConverter),
@@ -267,6 +271,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ContextAgenticMessageData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ContextAgenticMessageDataType), TypeInfoPropertyName = "ContextAgenticMessageDataType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfiguration))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationScope), TypeInfoPropertyName = "AgentConfigurationScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationModel))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.AgentSkill>))]

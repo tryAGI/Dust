@@ -95,12 +95,13 @@ namespace Dust
         public string? Status { get; set; }
 
         /// <summary>
-        /// Scope of the agent configuration<br/>
-        /// Example: workspace
+        /// Scope of the agent configuration. With explicit sharing of agents and skills, visible when the agent is shared with everyone in the workspace, hidden otherwise.<br/>
+        /// Example: visible
         /// </summary>
-        /// <example>workspace</example>
+        /// <example>visible</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("scope")]
-        public string? Scope { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Dust.JsonConverters.AgentConfigurationScopeJsonConverter))]
+        public global::Dust.AgentConfigurationScope? Scope { get; set; }
 
         /// <summary>
         /// Status of the user favorite for this configuration<br/>
@@ -226,8 +227,8 @@ namespace Dust
         /// Example: active
         /// </param>
         /// <param name="scope">
-        /// Scope of the agent configuration<br/>
-        /// Example: workspace
+        /// Scope of the agent configuration. With explicit sharing of agents and skills, visible when the agent is shared with everyone in the workspace, hidden otherwise.<br/>
+        /// Example: visible
         /// </param>
         /// <param name="userFavorite">
         /// Status of the user favorite for this configuration<br/>
@@ -277,7 +278,7 @@ namespace Dust
             string? instructions,
             string? pictureUrl,
             string? status,
-            string? scope,
+            global::Dust.AgentConfigurationScope? scope,
             bool? userFavorite,
             global::Dust.AgentConfigurationModel? model,
             byte[]? actions,

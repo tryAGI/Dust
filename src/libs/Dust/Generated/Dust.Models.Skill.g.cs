@@ -147,11 +147,17 @@ namespace Dust
         public bool? IsDefault { get; set; }
 
         /// <summary>
-        /// Who the skill is available to (users_and_agents makes it discoverable by agents)
+        /// Who the skill is available to (users_and_agents makes it discoverable by agents). With explicit sharing of agents and skills, editors when the skill is not shared with everyone in the workspace.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("availability")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Dust.JsonConverters.SkillAvailabilityJsonConverter))]
         public global::Dust.SkillAvailability? Availability { get; set; }
+
+        /// <summary>
+        /// Whether agents discover the skill on their own
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("discoverableByAgents")]
+        public bool? DiscoverableByAgents { get; set; }
 
         /// <summary>
         /// Instructions used by the agent when running the skill
@@ -240,7 +246,10 @@ namespace Dust
         /// Whether the authenticated actor can edit the skill
         /// </param>
         /// <param name="availability">
-        /// Who the skill is available to (users_and_agents makes it discoverable by agents)
+        /// Who the skill is available to (users_and_agents makes it discoverable by agents). With explicit sharing of agents and skills, editors when the skill is not shared with everyone in the workspace.
+        /// </param>
+        /// <param name="discoverableByAgents">
+        /// Whether agents discover the skill on their own
         /// </param>
         /// <param name="instructions">
         /// Instructions used by the agent when running the skill
@@ -273,6 +282,7 @@ namespace Dust
             bool? canViewContent,
             bool? canWrite,
             global::Dust.SkillAvailability? availability,
+            bool? discoverableByAgents,
             string? instructions,
             string? instructionsHtml,
             global::System.Collections.Generic.IList<global::Dust.MCPServerView>? tools)
@@ -297,6 +307,7 @@ namespace Dust
             this.CanViewContent = canViewContent;
             this.CanWrite = canWrite;
             this.Availability = availability;
+            this.DiscoverableByAgents = discoverableByAgents;
             this.Instructions = instructions;
             this.InstructionsHtml = instructionsHtml;
             this.Tools = tools;

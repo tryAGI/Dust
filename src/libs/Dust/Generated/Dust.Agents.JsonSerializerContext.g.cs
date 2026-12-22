@@ -20,6 +20,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfiguration))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationScope), TypeInfoPropertyName = "AgentConfigurationScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationModel))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.AgentSkill>))]
@@ -81,6 +82,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationScope?), TypeInfoPropertyName = "NullableAgentConfigurationScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationTagKind?), TypeInfoPropertyName = "NullableAgentConfigurationTagKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChange?), TypeInfoPropertyName = "NullableResourceAccessChange2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ResourceAccessChangeVariant1Role?), TypeInfoPropertyName = "NullableResourceAccessChangeVariant1Role2")]
@@ -179,7 +181,11 @@ namespace Dust
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Dust.AgentConfigurationTagKind)
+                    typeToConvert == typeof(global::Dust.AgentConfigurationScope)
+
+                    || typeToConvert == typeof(global::Dust.AgentConfigurationScope?)
+
+                    || typeToConvert == typeof(global::Dust.AgentConfigurationTagKind)
 
                     || typeToConvert == typeof(global::Dust.AgentConfigurationTagKind?)
 
@@ -232,6 +238,16 @@ namespace Dust
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::Dust.AgentConfigurationScope))
+                {
+                    return new global::Dust.JsonConverters.AgentConfigurationScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.AgentConfigurationScope?))
+                {
+                    return new global::Dust.JsonConverters.AgentConfigurationScopeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Dust.AgentConfigurationTagKind))
                 {
                     return new global::Dust.JsonConverters.AgentConfigurationTagKindJsonConverter();
