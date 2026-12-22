@@ -134,1095 +134,1099 @@ namespace Dust
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.AgentConfigurationModel? Type24 { get; set; }
+        public global::Dust.AgentConfigurationScope? Type24 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type25 { get; set; }
+        public global::Dust.AgentConfigurationModel? Type25 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.AgentSkill>? Type26 { get; set; }
+        public byte[]? Type26 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.AgentSkill? Type27 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.AgentSkill>? Type27 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.AgentConfigurationTag>? Type28 { get; set; }
+        public global::Dust.AgentSkill? Type28 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.AgentConfigurationTag? Type29 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.AgentConfigurationTag>? Type29 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.AgentConfigurationTagKind? Type30 { get; set; }
+        public global::Dust.AgentConfigurationTag? Type30 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Conversation? Type31 { get; set; }
+        public global::Dust.AgentConfigurationTagKind? Type31 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationConversation1? Type32 { get; set; }
+        public global::Dust.Conversation? Type32 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItem>>? Type33 { get; set; }
+        public global::Dust.ConversationConversation1? Type33 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItem>? Type34 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItem>>? Type34 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationConversation1ContentItemItem? Type35 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItem>? Type35 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.Mention>? Type36 { get; set; }
+        public global::Dust.ConversationConversation1ContentItemItem? Type36 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Mention? Type37 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.Mention>? Type37 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItemAction>? Type38 { get; set; }
+        public global::Dust.Mention? Type38 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationConversation1ContentItemItemAction? Type39 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItemAction>? Type39 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItemActionGeneratedFile>? Type40 { get; set; }
+        public global::Dust.ConversationConversation1ContentItemItemAction? Type40 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationConversation1ContentItemItemActionGeneratedFile? Type41 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItemActionGeneratedFile>? Type41 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItemRawContent>? Type42 { get; set; }
+        public global::Dust.ConversationConversation1ContentItemItemActionGeneratedFile? Type42 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationConversation1ContentItemItemRawContent? Type43 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationConversation1ContentItemItemRawContent>? Type43 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingChange? Type44 { get; set; }
+        public global::Dust.ConversationConversation1ContentItemItemRawContent? Type44 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingChangeVariant1? Type45 { get; set; }
+        public global::Dust.ConversationSharingChange? Type45 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingChangeVariant1Permission? Type46 { get; set; }
+        public global::Dust.ConversationSharingChangeVariant1? Type46 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingChangeVariant2? Type47 { get; set; }
+        public global::Dust.ConversationSharingChangeVariant1Permission? Type47 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingChangeVariant2Permission? Type48 { get; set; }
+        public global::Dust.ConversationSharingChangeVariant2? Type48 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingChangeVariant3? Type49 { get; set; }
+        public global::Dust.ConversationSharingChangeVariant2Permission? Type49 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingChangeVariant3Permission? Type50 { get; set; }
+        public global::Dust.ConversationSharingChangeVariant3? Type50 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharing? Type51 { get; set; }
+        public global::Dust.ConversationSharingChangeVariant3Permission? Type51 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingOwner? Type52 { get; set; }
+        public global::Dust.ConversationSharing? Type52 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingMember>? Type53 { get; set; }
+        public global::Dust.ConversationSharingOwner? Type53 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingMember? Type54 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingMember>? Type54 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingGroup>? Type55 { get; set; }
+        public global::Dust.ConversationSharingMember? Type55 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingGroup? Type56 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingGroup>? Type56 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingKey>? Type57 { get; set; }
+        public global::Dust.ConversationSharingGroup? Type57 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ConversationSharingKey? Type58 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingKey>? Type58 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessChange? Type59 { get; set; }
+        public global::Dust.ConversationSharingKey? Type59 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessChangeVariant1? Type60 { get; set; }
+        public global::Dust.ResourceAccessChange? Type60 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessChangeVariant1Role? Type61 { get; set; }
+        public global::Dust.ResourceAccessChangeVariant1? Type61 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessChangeVariant2? Type62 { get; set; }
+        public global::Dust.ResourceAccessChangeVariant1Role? Type62 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessChangeVariant2Role? Type63 { get; set; }
+        public global::Dust.ResourceAccessChangeVariant2? Type63 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessUser? Type64 { get; set; }
+        public global::Dust.ResourceAccessChangeVariant2Role? Type64 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessGroup? Type65 { get; set; }
+        public global::Dust.ResourceAccessUser? Type65 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessResponse? Type66 { get; set; }
+        public global::Dust.ResourceAccessGroup? Type66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ResourceAccessResponseAccess? Type67 { get; set; }
+        public global::Dust.ResourceAccessResponse? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ResourceAccessUser>? Type68 { get; set; }
+        public global::Dust.ResourceAccessResponseAccess? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ResourceAccessGroup>? Type69 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ResourceAccessUser>? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.RichMention? Type70 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ResourceAccessGroup>? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.RichMentionType? Type71 { get; set; }
+        public global::Dust.RichMention? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Message? Type72 { get; set; }
+        public global::Dust.RichMentionType? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ModelSelection? Type73 { get; set; }
+        public global::Dust.Message? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ModelSelectionReasoningEffort? Type74 { get; set; }
+        public global::Dust.ModelSelection? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.ContentFragment? Type75 { get; set; }
+        public global::Dust.ModelSelectionReasoningEffort? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Space? Type76 { get; set; }
+        public global::Dust.ContentFragment? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.SpaceKind? Type77 { get; set; }
+        public global::Dust.Space? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Datasource? Type78 { get; set; }
+        public global::Dust.SpaceKind? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Table? Type79 { get; set; }
+        public global::Dust.Datasource? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.TableSchemaItem>? Type80 { get; set; }
+        public global::Dust.Table? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.TableSchemaItem? Type81 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.TableSchemaItem>? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.TableSchemaItemValueType? Type82 { get; set; }
+        public global::Dust.TableSchemaItem? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DatasourceView? Type83 { get; set; }
+        public global::Dust.TableSchemaItemValueType? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DatasourceViewCategory? Type84 { get; set; }
+        public global::Dust.DatasourceView? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DatasourceViewEditedByUser? Type85 { get; set; }
+        public global::Dust.DatasourceViewCategory? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DatasourceViewKind? Type86 { get; set; }
+        public global::Dust.DatasourceViewEditedByUser? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.SkillSourceMetadata? Type87 { get; set; }
+        public global::Dust.DatasourceViewKind? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Skill? Type88 { get; set; }
+        public global::Dust.SkillSourceMetadata? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.SkillStatus? Type89 { get; set; }
+        public global::Dust.Skill? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.SkillSource? Type90 { get; set; }
+        public global::Dust.SkillStatus? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.SkillReinforcement? Type91 { get; set; }
+        public global::Dust.SkillSource? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.SkillFileAttachment>? Type92 { get; set; }
+        public global::Dust.SkillReinforcement? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.SkillFileAttachment? Type93 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.SkillFileAttachment>? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.SkillAvailability? Type94 { get; set; }
+        public global::Dust.SkillFileAttachment? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.MCPServerView>? Type95 { get; set; }
+        public global::Dust.SkillAvailability? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerView? Type96 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.MCPServerView>? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Run? Type97 { get; set; }
+        public global::Dust.MCPServerView? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.RunStatus? Type98 { get; set; }
+        public global::Dust.Run? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public object? Type99 { get; set; }
+        public global::Dust.RunStatus? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Dust.RunTraceItem>>? Type100 { get; set; }
+        public object? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.RunTraceItem>? Type101 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Dust.RunTraceItem>>? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.RunTraceItem? Type102 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.RunTraceItem>? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Document? Type103 { get; set; }
+        public global::Dust.RunTraceItem? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<object>? Type104 { get; set; }
+        public global::Dust.Document? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerViewServerType? Type105 { get; set; }
+        public global::System.Collections.Generic.IList<object>? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerViewServer? Type106 { get; set; }
+        public global::Dust.MCPServerViewServerType? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerViewServerAuthorization? Type107 { get; set; }
+        public global::Dust.MCPServerViewServer? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.MCPServerViewServerAuthorizationSupportedUseCase>? Type108 { get; set; }
+        public global::Dust.MCPServerViewServerAuthorization? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerViewServerAuthorizationSupportedUseCase? Type109 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.MCPServerViewServerAuthorizationSupportedUseCase>? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.MCPServerViewServerTool>? Type110 { get; set; }
+        public global::Dust.MCPServerViewServerAuthorizationSupportedUseCase? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerViewServerTool? Type111 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.MCPServerViewServerTool>? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerViewOAuthUseCase? Type112 { get; set; }
+        public global::Dust.MCPServerViewServerTool? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.MCPServerViewEditedByUser? Type113 { get; set; }
+        public global::Dust.MCPServerViewOAuthUseCase? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.Trigger? Type114 { get; set; }
+        public global::Dust.MCPServerViewEditedByUser? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.TriggerKind? Type115 { get; set; }
+        public global::Dust.Trigger? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.TriggerStatus? Type116 { get; set; }
+        public global::Dust.TriggerKind? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.TriggerExecutionMode? Type117 { get; set; }
+        public global::Dust.TriggerStatus? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.TriggerWebhookSource? Type118 { get; set; }
+        public global::Dust.TriggerExecutionMode? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAnalyticsConsumptionExportRequest? Type119 { get; set; }
+        public global::Dust.TriggerWebhookSource? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.DateTime? Type120 { get; set; }
+        public global::Dust.CreateWAnalyticsConsumptionExportRequest? Type120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAnalyticsConsumptionExportRequestFormat? Type121 { get; set; }
+        public global::System.DateTime? Type121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter? Type122 { get; set; }
+        public global::Dust.CreateWAnalyticsConsumptionExportRequestFormat? Type122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAnalyticsConsumptionExportRequestFilter? Type123 { get; set; }
+        public global::Dust.CreateWAnalyticsConsumptionExportRequestCsvDelimiter? Type123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsAccessRequest? Type124 { get; set; }
+        public global::Dust.CreateWAnalyticsConsumptionExportRequestFilter? Type124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ResourceAccessChange>? Type125 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsAccessRequest? Type125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequest? Type126 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ResourceAccessChange>? Type126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestAgent? Type127 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequest? Type127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestAgentScope? Type128 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestAgent? Type128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestGenerationSettings? Type129 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestAgentScope? Type129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsRequestTag>? Type130 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestGenerationSettings? Type130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestTag? Type131 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsRequestTag>? Type131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestTagKind? Type132 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestTag? Type132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsRequestSkill>? Type133 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestTagKind? Type133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestSkill? Type134 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsRequestSkill>? Type134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItem>? Type135 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestSkill? Type135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItem? Type136 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItem>? Type136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItemType? Type137 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItem? Type137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItemConfiguration? Type138 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItemType? Type138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequest? Type139 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsRequestToolsetItemConfiguration? Type139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestAgent? Type140 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequest? Type140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestAgentScope? Type141 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestAgent? Type141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestGenerationSettings? Type142 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestAgentScope? Type142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantAgentConfigurationsImportRequestTag>? Type143 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestGenerationSettings? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestTag? Type144 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantAgentConfigurationsImportRequestTag>? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestTagKind? Type145 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestTag? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantAgentConfigurationsImportRequestToolsetItem>? Type146 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestTagKind? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestToolsetItem? Type147 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantAgentConfigurationsImportRequestToolsetItem>? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestToolsetItemType? Type148 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestToolsetItem? Type148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsCancelRequest? Type149 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportRequestToolsetItemType? Type149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.OneOf<global::Dust.PatchWAssistantConversationsRequestVariant1, global::Dust.PatchWAssistantConversationsRequestVariant2>? Type150 { get; set; }
+        public global::Dust.CreateWAssistantConversationsCancelRequest? Type150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantConversationsRequestVariant1? Type151 { get; set; }
+        public global::Dust.OneOf<global::Dust.PatchWAssistantConversationsRequestVariant1, global::Dust.PatchWAssistantConversationsRequestVariant2>? Type151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantConversationsRequestVariant2? Type152 { get; set; }
+        public global::Dust.PatchWAssistantConversationsRequestVariant1? Type152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesAnswerQuestionRequest? Type153 { get; set; }
+        public global::Dust.PatchWAssistantConversationsRequestVariant2? Type153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesAnswerQuestionRequestAnswer? Type154 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesAnswerQuestionRequest? Type154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<int>? Type155 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesAnswerQuestionRequestAnswer? Type155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesEditRequest? Type156 { get; set; }
+        public global::System.Collections.Generic.IList<int>? Type156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantConversationsMessagesEditRequestMention>? Type157 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesEditRequest? Type157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesEditRequestMention? Type158 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantConversationsMessagesEditRequestMention>? Type158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesFeedbacksRequest? Type159 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesEditRequestMention? Type159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesFeedbacksRequestThumbDirection? Type160 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesFeedbacksRequest? Type160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesValidateActionRequest? Type161 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesFeedbacksRequestThumbDirection? Type161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved? Type162 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesValidateActionRequest? Type162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantConversationsSharingRequest? Type163 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesValidateActionRequestApproved? Type163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingChange>? Type164 { get; set; }
+        public global::Dust.PatchWAssistantConversationsSharingRequest? Type164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsRequest? Type165 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ConversationSharingChange>? Type165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.ContentFragment>? Type166 { get; set; }
+        public global::Dust.CreateWAssistantConversationsRequest? Type166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant1? Type167 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.ContentFragment>? Type167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant2? Type168 { get; set; }
+        public global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant1? Type168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant3? Type169 { get; set; }
+        public global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant2? Type169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantMentionsParseRequest? Type170 { get; set; }
+        public global::Dust.CreateWAssistantConversationsRequestSharedWithItemVariant3? Type170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWFilesRequest? Type171 { get; set; }
+        public global::Dust.CreateWAssistantMentionsParseRequest? Type171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWMcpDeregisterRequest? Type172 { get; set; }
+        public global::Dust.CreateWFilesRequest? Type172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWMcpHeartbeatRequest? Type173 { get; set; }
+        public global::Dust.CreateWMcpDeregisterRequest? Type173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWMcpRegisterRequest? Type174 { get; set; }
+        public global::Dust.CreateWMcpHeartbeatRequest? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWMcpResultsRequest? Type175 { get; set; }
+        public global::Dust.CreateWMcpRegisterRequest? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSearchRequest? Type176 { get; set; }
+        public global::Dust.CreateWMcpResultsRequest? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSearchToolsUploadRequest? Type177 { get; set; }
+        public global::Dust.CreateWSearchRequest? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWSkillsAccessRequest? Type178 { get; set; }
+        public global::Dust.CreateWSearchToolsUploadRequest? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSkillsRequest? Type179 { get; set; }
+        public global::Dust.PatchWSkillsAccessRequest? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<byte[]>? Type180 { get; set; }
+        public global::Dust.CreateWSkillsRequest? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSkillsRequestOnConflict? Type181 { get; set; }
+        public global::System.Collections.Generic.IList<byte[]>? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSkillsRequestAvailability? Type182 { get; set; }
+        public global::Dust.CreateWSkillsRequestOnConflict? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesAppsRunsRequest? Type183 { get; set; }
+        public global::Dust.CreateWSkillsRequestAvailability? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesAppsRunsRequestConfig? Type184 { get; set; }
+        public global::Dust.CreateWSpacesAppsRunsRequest? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesAppsRunsRequestConfigModel? Type185 { get; set; }
+        public global::Dust.CreateWSpacesAppsRunsRequestConfig? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.OneOf<global::Dust.PatchWSpacesDataSourceViewsRequestVariant1, global::Dust.PatchWSpacesDataSourceViewsRequestVariant2>? Type186 { get; set; }
+        public global::Dust.CreateWSpacesAppsRunsRequestConfigModel? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWSpacesDataSourceViewsRequestVariant1? Type187 { get; set; }
+        public global::Dust.OneOf<global::Dust.PatchWSpacesDataSourceViewsRequestVariant1, global::Dust.PatchWSpacesDataSourceViewsRequestVariant2>? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWSpacesDataSourceViewsRequestVariant2? Type188 { get; set; }
+        public global::Dust.PatchWSpacesDataSourceViewsRequestVariant1? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesDocumentsRequest? Type189 { get; set; }
+        public global::Dust.PatchWSpacesDataSourceViewsRequestVariant2? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesDocumentsParentsRequest? Type190 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesDocumentsRequest? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequest? Type191 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesDocumentsParentsRequest? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRow>? Type192 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequest? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRow? Type193 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRow>? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.OneOf<string, double?, bool?, global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRowValue2>? Type194 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRow? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRowValue2? Type195 { get; set; }
+        public global::Dust.OneOf<string, double?, bool?, global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRowValue2>? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRowValueType? Type196 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRowValue2? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesTablesRequest? Type197 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesTablesRowsRequestRowValueType? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAnalyticsExportTable? Type198 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesTablesRequest? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAnalyticsExportFormat? Type199 { get; set; }
+        public global::Dust.GetWAnalyticsExportTable? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantAgentConfigurationsView? Type200 { get; set; }
+        public global::Dust.GetWAnalyticsExportFormat? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantAgentConfigurationsWithAuthors? Type201 { get; set; }
+        public global::Dust.GetWAssistantAgentConfigurationsView? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantAgentConfigurationsVariant? Type202 { get; set; }
+        public global::Dust.GetWAssistantAgentConfigurationsWithAuthors? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWAssistantConversationsMentionsSuggestionsSelectItem>? Type203 { get; set; }
+        public global::Dust.GetWAssistantAgentConfigurationsVariant? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsMentionsSuggestionsSelectItem? Type204 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWAssistantConversationsMentionsSuggestionsSelectItem>? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWAssistantMentionsSuggestionsSelectItem>? Type205 { get; set; }
+        public global::Dust.GetWAssistantConversationsMentionsSuggestionsSelectItem? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantMentionsSuggestionsSelectItem? Type206 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWAssistantMentionsSuggestionsSelectItem>? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWPodsExportFormat? Type207 { get; set; }
+        public global::Dust.GetWAssistantMentionsSuggestionsSelectItem? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSearchViewType? Type208 { get; set; }
+        public global::Dust.GetWPodsExportFormat? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSkillsStatus? Type209 { get; set; }
+        public global::Dust.GetWSearchViewType? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWSkillsAvailabilityItem>? Type210 { get; set; }
+        public global::Dust.GetWSkillsStatus? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSkillsAvailabilityItem? Type211 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWSkillsAvailabilityItem>? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWTriggersKind? Type212 { get; set; }
+        public global::Dust.GetWSkillsAvailabilityItem? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantAgentConfigurationsResponse? Type213 { get; set; }
+        public global::Dust.GetWTriggersKind? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.AgentConfiguration>? Type214 { get; set; }
+        public global::Dust.GetWAssistantAgentConfigurationsResponse? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantAgentConfigurationsResponse2? Type215 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.AgentConfiguration>? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsResponse? Type216 { get; set; }
+        public global::Dust.GetWAssistantAgentConfigurationsResponse2? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsResponseSkippedAction>? Type217 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsResponse? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantAgentConfigurationsResponseSkippedAction? Type218 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.PatchWAssistantAgentConfigurationsResponseSkippedAction>? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DeleteWAssistantAgentConfigurationsResponse? Type219 { get; set; }
+        public global::Dust.PatchWAssistantAgentConfigurationsResponseSkippedAction? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportResponse? Type220 { get; set; }
+        public global::Dust.DeleteWAssistantAgentConfigurationsResponse? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantAgentConfigurationsImportResponseSkippedAction>? Type221 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportResponse? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantAgentConfigurationsImportResponseSkippedAction? Type222 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.CreateWAssistantAgentConfigurationsImportResponseSkippedAction>? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantAgentConfigurationsSearchResponse? Type223 { get; set; }
+        public global::Dust.CreateWAssistantAgentConfigurationsImportResponseSkippedAction? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsCancelResponse? Type224 { get; set; }
+        public global::Dust.GetWAssistantAgentConfigurationsSearchResponse? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsEventsResponse? Type225 { get; set; }
+        public global::Dust.CreateWAssistantConversationsCancelResponse? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsFeedbacksResponse? Type226 { get; set; }
+        public global::Dust.GetWAssistantConversationsEventsResponse? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWAssistantConversationsFeedbacksResponseFeedback>? Type227 { get; set; }
+        public global::Dust.GetWAssistantConversationsFeedbacksResponse? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsFeedbacksResponseFeedback? Type228 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWAssistantConversationsFeedbacksResponseFeedback>? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsFeedbacksResponseFeedbackThumbDirection? Type229 { get; set; }
+        public global::Dust.GetWAssistantConversationsFeedbacksResponseFeedback? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantConversationsResponse? Type230 { get; set; }
+        public global::Dust.GetWAssistantConversationsFeedbacksResponseFeedbackThumbDirection? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsMentionsSuggestionsResponse? Type231 { get; set; }
+        public global::Dust.PatchWAssistantConversationsResponse? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.RichMention>? Type232 { get; set; }
+        public global::Dust.GetWAssistantConversationsMentionsSuggestionsResponse? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesAnswerQuestionResponse? Type233 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.RichMention>? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesEditResponse? Type234 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesAnswerQuestionResponse? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsMessagesEventsResponse? Type235 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesEditResponse? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesFeedbacksResponse? Type236 { get; set; }
+        public global::Dust.GetWAssistantConversationsMessagesEventsResponse? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DeleteWAssistantConversationsMessagesFeedbacksResponse? Type237 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesFeedbacksResponse? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesValidateActionResponse? Type238 { get; set; }
+        public global::Dust.DeleteWAssistantConversationsMessagesFeedbacksResponse? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantConversationsMessagesResponse? Type239 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesValidateActionResponse? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantConversationsSharingResponse? Type240 { get; set; }
+        public global::Dust.CreateWAssistantConversationsMessagesResponse? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.PatchWAssistantConversationsSharingResponse? Type241 { get; set; }
+        public global::Dust.GetWAssistantConversationsSharingResponse? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWAssistantMentionsParseResponse? Type242 { get; set; }
+        public global::Dust.PatchWAssistantConversationsSharingResponse? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWAssistantMentionsSuggestionsResponse? Type243 { get; set; }
+        public global::Dust.CreateWAssistantMentionsParseResponse? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWFilesResponse? Type244 { get; set; }
+        public global::Dust.GetWAssistantMentionsSuggestionsResponse? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWFilesResponseFile? Type245 { get; set; }
+        public global::Dust.CreateWFilesResponse? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWMcpHeartbeatResponse? Type246 { get; set; }
+        public global::Dust.CreateWFilesResponseFile? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWMcpRegisterResponse? Type247 { get; set; }
+        public global::Dust.CreateWMcpHeartbeatResponse? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWMcpRequestsResponse? Type248 { get; set; }
+        public global::Dust.CreateWMcpRegisterResponse? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWPodsFilesResponse? Type249 { get; set; }
+        public global::Dust.GetWMcpRequestsResponse? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWPodsFilesResponseFile? Type250 { get; set; }
+        public global::Dust.CreateWPodsFilesResponse? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWPodsFilesResponse? Type251 { get; set; }
+        public global::Dust.CreateWPodsFilesResponseFile? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWPodsExportResponse? Type252 { get; set; }
+        public global::Dust.GetWPodsFilesResponse? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWPodsExportResponsePod>? Type253 { get; set; }
+        public global::Dust.GetWPodsExportResponse? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWPodsExportResponsePod? Type254 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWPodsExportResponsePod>? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWPodsExportResponsePodAccess? Type255 { get; set; }
+        public global::Dust.GetWPodsExportResponsePod? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWPodsExportResponsePodStatus? Type256 { get; set; }
+        public global::Dust.GetWPodsExportResponsePodAccess? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.OneOf<string, double?, bool?>? Type257 { get; set; }
+        public global::Dust.GetWPodsExportResponsePodStatus? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DeleteWSkillsResponse? Type258 { get; set; }
+        public global::Dust.OneOf<string, double?, bool?>? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSkillsResponse? Type259 { get; set; }
+        public global::Dust.DeleteWSkillsResponse? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.Skill>? Type260 { get; set; }
+        public global::Dust.GetWSkillsResponse? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSkillsResponse? Type261 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.Skill>? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.CreateWSkillsResponseSkippedItem>? Type262 { get; set; }
+        public global::Dust.CreateWSkillsResponse? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSkillsResponseSkippedItem? Type263 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.CreateWSkillsResponseSkippedItem>? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.CreateWSkillsResponseSkippedAttachment>? Type264 { get; set; }
+        public global::Dust.CreateWSkillsResponseSkippedItem? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSkillsResponseSkippedAttachment? Type265 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.CreateWSkillsResponseSkippedAttachment>? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesAppsRunsResponse? Type266 { get; set; }
+        public global::Dust.CreateWSkillsResponseSkippedAttachment? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesAppsRunsResponse? Type267 { get; set; }
+        public global::Dust.GetWSpacesAppsRunsResponse? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesAppsResponse? Type268 { get; set; }
+        public global::Dust.CreateWSpacesAppsRunsResponse? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWSpacesAppsResponseApp>? Type269 { get; set; }
+        public global::Dust.GetWSpacesAppsResponse? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesAppsResponseApp? Type270 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWSpacesAppsResponseApp>? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourceViewsSearchResponse? Type271 { get; set; }
+        public global::Dust.GetWSpacesAppsResponseApp? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWSpacesDataSourceViewsSearchResponseDocument>? Type272 { get; set; }
+        public global::Dust.GetWSpacesDataSourceViewsSearchResponse? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourceViewsSearchResponseDocument? Type273 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWSpacesDataSourceViewsSearchResponseDocument>? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourceViewsResponse? Type274 { get; set; }
+        public global::Dust.GetWSpacesDataSourceViewsSearchResponseDocument? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.DatasourceView>? Type275 { get; set; }
+        public global::Dust.GetWSpacesDataSourceViewsResponse? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourcesCheckUpsertQueueResponse? Type276 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.DatasourceView>? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourcesDocumentsResponse2? Type277 { get; set; }
+        public global::Dust.GetWSpacesDataSourcesCheckUpsertQueueResponse? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesDocumentsResponse? Type278 { get; set; }
+        public global::Dust.GetWSpacesDataSourcesDocumentsResponse2? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DeleteWSpacesDataSourcesDocumentsResponse? Type279 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesDocumentsResponse? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.DeleteWSpacesDataSourcesDocumentsResponseDocument? Type280 { get; set; }
+        public global::Dust.DeleteWSpacesDataSourcesDocumentsResponse? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourcesDocumentsResponse? Type281 { get; set; }
+        public global::Dust.DeleteWSpacesDataSourcesDocumentsResponseDocument? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.Document>? Type282 { get; set; }
+        public global::Dust.GetWSpacesDataSourcesDocumentsResponse? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourcesSearchResponse? Type283 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.Document>? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.GetWSpacesDataSourcesSearchResponseDocument>? Type284 { get; set; }
+        public global::Dust.GetWSpacesDataSourcesSearchResponse? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourcesSearchResponseDocument? Type285 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.GetWSpacesDataSourcesSearchResponseDocument>? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.Datasource>? Type286 { get; set; }
+        public global::Dust.GetWSpacesDataSourcesSearchResponseDocument? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourcesTablesResponse? Type287 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.Datasource>? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.Table>? Type288 { get; set; }
+        public global::Dust.GetWSpacesDataSourcesTablesResponse? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.CreateWSpacesDataSourcesTablesResponse? Type289 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.Table>? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesDataSourcesResponse? Type290 { get; set; }
+        public global::Dust.CreateWSpacesDataSourcesTablesResponse? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesMcpServerViewsResponse? Type291 { get; set; }
+        public global::Dust.GetWSpacesDataSourcesResponse? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWSpacesResponse? Type292 { get; set; }
+        public global::Dust.GetWSpacesMcpServerViewsResponse? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.Space>? Type293 { get; set; }
+        public global::Dust.GetWSpacesResponse? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWTriggersResponse2? Type294 { get; set; }
+        public global::System.Collections.Generic.IList<global::Dust.Space>? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Dust.GetWTriggersResponse? Type295 { get; set; }
+        public global::Dust.GetWTriggersResponse2? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Dust.Trigger>? Type296 { get; set; }
+        public global::Dust.GetWTriggersResponse? Type296 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Dust.Trigger>? Type297 { get; set; }
 
         /// <summary>
         ///

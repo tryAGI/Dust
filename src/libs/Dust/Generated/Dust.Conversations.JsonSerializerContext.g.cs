@@ -40,6 +40,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ContextAgenticMessageData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ContextAgenticMessageDataType), TypeInfoPropertyName = "ContextAgenticMessageDataType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfiguration))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationScope), TypeInfoPropertyName = "AgentConfigurationScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationModel))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Dust.AgentSkill>))]
@@ -119,6 +120,7 @@ namespace Dust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.WorkspaceRole?), TypeInfoPropertyName = "NullableWorkspaceRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.WorkspaceLocale?), TypeInfoPropertyName = "NullableWorkspaceLocale2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ContextAgenticMessageDataType?), TypeInfoPropertyName = "NullableContextAgenticMessageDataType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationScope?), TypeInfoPropertyName = "NullableAgentConfigurationScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.AgentConfigurationTagKind?), TypeInfoPropertyName = "NullableAgentConfigurationTagKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ConversationSharingChange?), TypeInfoPropertyName = "NullableConversationSharingChange2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Dust.ConversationSharingChangeVariant1Permission?), TypeInfoPropertyName = "NullableConversationSharingChangeVariant1Permission2")]
@@ -231,6 +233,10 @@ namespace Dust
 
                     || typeToConvert == typeof(global::Dust.ContextAgenticMessageDataType?)
 
+                    || typeToConvert == typeof(global::Dust.AgentConfigurationScope)
+
+                    || typeToConvert == typeof(global::Dust.AgentConfigurationScope?)
+
                     || typeToConvert == typeof(global::Dust.AgentConfigurationTagKind)
 
                     || typeToConvert == typeof(global::Dust.AgentConfigurationTagKind?)
@@ -288,6 +294,16 @@ namespace Dust
                 if (typeToConvert == typeof(global::Dust.ContextAgenticMessageDataType?))
                 {
                     return new global::Dust.JsonConverters.ContextAgenticMessageDataTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.AgentConfigurationScope))
+                {
+                    return new global::Dust.JsonConverters.AgentConfigurationScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Dust.AgentConfigurationScope?))
+                {
+                    return new global::Dust.JsonConverters.AgentConfigurationScopeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Dust.AgentConfigurationTagKind))

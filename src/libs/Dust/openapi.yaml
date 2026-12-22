@@ -4516,7 +4516,7 @@
             "in": "query",
             "name": "availability",
             "required": false,
-            "description": "Filter skills by availability. Repeatable to match several values. Unpublished (editors) skills are only returned when bypassEditorVisibility is set.",
+            "description": "Filter skills by availability, matching the availability returned for each skill. Repeatable to match several values. Unpublished (editors) skills are only returned when bypassEditorVisibility is set.",
             "schema": {
               "type": "array",
               "items": {
@@ -7779,8 +7779,13 @@
           },
           "scope": {
             "type": "string",
-            "description": "Scope of the agent configuration",
-            "example": "workspace"
+            "enum": [
+              "global",
+              "visible",
+              "hidden"
+            ],
+            "description": "Scope of the agent configuration. With explicit sharing of agents and skills, visible when the agent is shared with everyone in the workspace, hidden otherwise.",
+            "example": "visible"
           },
           "userFavorite": {
             "type": "boolean",
@@ -8964,7 +8969,11 @@
               "workspace_users",
               "users_and_agents"
             ],
-            "description": "Who the skill is available to (users_and_agents makes it discoverable by agents)"
+            "description": "Who the skill is available to (users_and_agents makes it discoverable by agents). With explicit sharing of agents and skills, editors when the skill is not shared with everyone in the workspace."
+          },
+          "discoverableByAgents": {
+            "type": "boolean",
+            "description": "Whether agents discover the skill on their own"
           },
           "instructions": {
             "type": "string",
