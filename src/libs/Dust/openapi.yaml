@@ -9345,6 +9345,11 @@
             "description": "Whether the MCP server view can only be used through skills",
             "example": false
           },
+          "isDiscoverable": {
+            "type": "boolean",
+            "description": "Whether agents can find and enable the MCP server view on their own with Discover Tools",
+            "example": true
+          },
           "editedByUser": {
             "type": "object",
             "nullable": true,

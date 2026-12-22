@@ -98,6 +98,14 @@ namespace Dust
         public required bool IsRestrictedToSkills { get; set; }
 
         /// <summary>
+        /// Whether agents can find and enable the MCP server view on their own with Discover Tools<br/>
+        /// Example: true
+        /// </summary>
+        /// <example>true</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("isDiscoverable")]
+        public bool? IsDiscoverable { get; set; }
+
+        /// <summary>
         /// Information about the user who last edited the MCP server view
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("editedByUser")]
@@ -153,6 +161,10 @@ namespace Dust
         /// OAuth use case for the MCP server view<br/>
         /// Example: platform_actions
         /// </param>
+        /// <param name="isDiscoverable">
+        /// Whether agents can find and enable the MCP server view on their own with Discover Tools<br/>
+        /// Example: true
+        /// </param>
         /// <param name="editedByUser">
         /// Information about the user who last edited the MCP server view
         /// </param>
@@ -171,6 +183,7 @@ namespace Dust
             global::Dust.MCPServerViewServerType? serverType,
             global::Dust.MCPServerViewServer? server,
             global::Dust.MCPServerViewOAuthUseCase? oAuthUseCase,
+            bool? isDiscoverable,
             global::Dust.MCPServerViewEditedByUser? editedByUser)
         {
             this.Id = id;
@@ -184,6 +197,7 @@ namespace Dust
             this.Server = server;
             this.OAuthUseCase = oAuthUseCase;
             this.IsRestrictedToSkills = isRestrictedToSkills;
+            this.IsDiscoverable = isDiscoverable;
             this.EditedByUser = editedByUser;
         }
 
