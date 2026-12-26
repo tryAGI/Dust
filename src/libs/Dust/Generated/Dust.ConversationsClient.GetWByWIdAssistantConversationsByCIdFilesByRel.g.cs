@@ -959,6 +959,72 @@ namespace Dust
         /// <param name="wId"></param>
         /// <param name="cId"></param>
         /// <param name="rel"></param>
+        /// <param name="destination">The buffer writer the response body is written to without materializing a byte array.</param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <returns>The number of bytes written to <paramref name="destination"/>.</returns>
+        /// <exception cref="global::Dust.ApiException"></exception>
+        public async global::System.Threading.Tasks.Task<long> GetWByWIdAssistantConversationsByCIdFilesByRelWriteToAsync(
+            string wId,
+            string cId,
+            string rel,
+            global::System.Buffers.IBufferWriter<byte> destination,
+            global::Dust.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default)
+        {
+            destination = destination ?? throw new global::System.ArgumentNullException(nameof(destination));
+
+            using var __stream = await GetWByWIdAssistantConversationsByCIdFilesByRelAsStreamAsync(
+                wId: wId,
+                cId: cId,
+                rel: rel,
+                requestOptions: requestOptions,
+                cancellationToken: cancellationToken
+            ).ConfigureAwait(false);
+
+            long __written = 0;
+            while (true)
+            {
+                var __memory = destination.GetMemory(8192);
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_0_OR_GREATER
+                var __read = await __stream.ReadAsync(__memory, cancellationToken).ConfigureAwait(false);
+#else
+                var __rented = global::System.Buffers.ArrayPool<byte>.Shared.Rent(__memory.Length);
+                int __read;
+                try
+                {
+                    __read = await __stream.ReadAsync(__rented, 0, __memory.Length, cancellationToken).ConfigureAwait(false);
+                    if (__read > 0)
+                    {
+                        new global::System.ReadOnlySpan<byte>(__rented, 0, __read).CopyTo(__memory.Span);
+                    }
+                }
+                finally
+                {
+                    global::System.Buffers.ArrayPool<byte>.Shared.Return(__rented);
+                }
+#endif
+                if (__read == 0)
+                {
+                    break;
+                }
+
+                destination.Advance(__read);
+                __written += __read;
+            }
+
+            return __written;
+        }
+        /// <summary>
+        /// Download a conversation-scoped file by path<br/>
+        /// Download a file from a conversation's file system by its scoped path. Pass the<br/>
+        /// canonical `filePath` surfaced in a message action's `generatedFiles` (the legacy<br/>
+        /// `conversation/foo.pdf` form is also accepted). The file content is streamed<br/>
+        /// directly from the conversation mount.
+        /// </summary>
+        /// <param name="wId"></param>
+        /// <param name="cId"></param>
+        /// <param name="rel"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Dust.ApiException"></exception>
