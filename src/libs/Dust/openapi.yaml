@@ -3244,6 +3244,56 @@
         }
       }
     },
+    "/api/v1/w/{wId}/credits/top-ups/export": {
+      "get": {
+        "summary": "Export the credit top-ups history",
+        "description": "Export the credit top-ups history of the workspace identified by {wId} in CSV format, as shown\nin Admin > Credits > Top-ups history: purchased credits, free credits, coupon credits and\ncredits granted by Dust. Expired top-ups are included, future ones are not.\n",
+        "tags": [
+          "Analytics"
+        ],
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "wId",
+            "required": true,
+            "description": "Unique string identifier for the workspace",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The top-ups, most recent first, with the columns `grantedAt`, `name`, `credits`,\n`amountBilled`, `currency` and `expiresAt`. Dates are UTC, formatted as `YYYY-MM-DD HH:mm:ss`.\n`amountBilled` is the amount billed so far, excluding taxes: for a top-up billed in\nseveral installments, it only counts the ones already due. It does not say if the\ninvoices are paid. `amountBilled` and `currency` are empty when nothing has been billed,\nsuch as for free credits. If an amount was billed in a currency we do not recognize,\n`amountBilled` is empty and `currency` is `UNKNOWN`.\n",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "grantedAt,name,credits,amountBilled,currency,expiresAt\n2026-08-13 09:00:00,\"Credit top-up: 5,000 credits\",5000,50,USD,2027-08-13 09:00:00\n"
+              }
+            }
+          },
+          "400": {
+            "description": "The workspace is not on credit-based billing"
+          },
+          "403": {
+            "description": "Requires an API key with admin scope (other authentication methods are rejected)"
+          },
+          "429": {
+            "description": "Rate limit exceeded (60 requests per minute per workspace)"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
     "/api/v1/w/{wId}/files": {
       "post": {
         "tags": [

@@ -1,0 +1,15 @@
+{
+  "Examples": [
+    {
+      "Order": 1,
+      "Title": "Export the credit top-ups history",
+      "Slug": "export-the-credit-top-ups-history",
+      "Description": "Export the credit top-ups history of the workspace identified by {wId} in CSV format, as shown\nin Admin \u003E Credits \u003E Top-ups history: purchased credits, free credits, coupon credits and\ncredits granted by Dust. Expired top-ups are included, future ones are not.",
+      "Language": "http",
+      "Code": "### Export the credit top-ups history\nGET {{host}}/api/v1/w/{{wId}}/credits/top-ups/export\nAuthorization: Bearer {{token}}\nAccept: text/csv\n\n## Responses\n# 200\n# Description: The top-ups, most recent first, with the columns \u0060grantedAt\u0060, \u0060name\u0060, \u0060credits\u0060,\n\u0060amountBilled\u0060, \u0060currency\u0060 and \u0060expiresAt\u0060. Dates are UTC, formatted as \u0060YYYY-MM-DD HH:mm:ss\u0060.\n\u0060amountBilled\u0060 is the amount billed so far, excluding taxes: for a top-up billed in\nseveral installments, it only counts the ones already due. It does not say if the\ninvoices are paid. \u0060amountBilled\u0060 and \u0060currency\u0060 are empty when nothing has been billed,\nsuch as for free credits. If an amount was billed in a currency we do not recognize,\n\u0060amountBilled\u0060 is empty and \u0060currency\u0060 is \u0060UNKNOWN\u0060.\n\n# Content-Type: text/csv\n# 400\n# Description: The workspace is not on credit-based billing\n# 403\n# Description: Requires an API key with admin scope (other authentication methods are rejected)\n# 429\n# Description: Rate limit exceeded (60 requests per minute per workspace)\n# 500\n# Description: Internal Server Error",
+      "Format": "http",
+      "OperationId": "getWByWIdCreditsTopUpsExport",
+      "Setup": null
+    }
+  ]
+}
